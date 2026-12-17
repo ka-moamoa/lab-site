@@ -54,7 +54,6 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 ### PhD Students
 
 - [John Mamish](https://johnmamish.com/)
-- [Christopher Kraemer](https://chrispkraemer.github.io/chrispkraemer/)
 - [Alex Curtiss](https://winnemaclabs.com/)
 - [Rishabh Goel](https://www.rishgoel.com)
 - [Eric Greenlee](https://ericgreenlee.github.io/)
@@ -100,6 +99,7 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - [Dr. Alex Cabral](https://a-cabral.github.io/) (Asst. Prof at MIT)
 - [Dr. Yaman Sangar](https://ee.calpoly.edu/faculty/ysangar) (Asst. Prof at Cal Poly)
 - [Blaine Rothrock](https://blainerothrock.com/) (Asst. Prof at Purdue)
+- [Dr. Christopher Kraemer](https://chrispkraemer.github.io/chrispkraemer/)
 
 
 ### Masters
@@ -116,6 +116,7 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - [Disha Sikaria](https://dishasikaria.com/) (Kensho)
 - [Akanksha Tanwar](https://www.linkedin.com/in/akankshatanwar17/) (Visa)
 - [Anil Kumar Soma](https://www.linkedin.com/in/soma1809/) (Qualcomm)
+- [Samuel Gussman](https://www.linkedin.com/in/samuel-gussman/)
 
 ### Undergratuate
 - Bill Yen (PhD, Stanford)
