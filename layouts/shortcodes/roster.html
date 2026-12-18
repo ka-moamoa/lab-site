@@ -1,0 +1,22 @@
+<ul class="team-roster" role="list">
+  {{ range index hugo.Data.roster (.Get 0) }}
+    <li>
+      {{ $portrait := and .photo (resources.Get (printf "team/%s" .photo)) }}
+      {{ with $portrait }}
+        <img class="team-avatar nozoom" src="{{ .RelPermalink }}" width="48" height="48" loading="lazy" alt="">
+      {{ else }}
+        {{ $parts := split (strings.TrimPrefix "Dr. " .name) " " }}
+        {{ $last := index $parts (sub (len $parts) 1) }}
+        <span class="team-avatar" aria-hidden="true">{{ substr (index $parts 0) 0 1 }}{{ substr $last 0 1 }}</span>
+      {{ end }}
+      <div>
+        {{ if .url }}
+          <a href="{{ .url }}" target="_blank" rel="noreferrer">{{ .name }}</a>
+        {{ else }}
+          {{ .name }}
+        {{ end }}
+        {{ with .role }}<span class="team-role">{{ . }}</span>{{ end }}
+      </div>
+    </li>
+  {{ end }}
+</ul>

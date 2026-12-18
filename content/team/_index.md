@@ -53,24 +53,7 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 
 ### PhD Students
 
-- [John Mamish](https://johnmamish.com/)
-- [Alex Curtiss](https://winnemaclabs.com/)
-- [Rishabh Goel](https://www.rishgoel.com)
-- [Eric Greenlee](https://ericgreenlee.github.io/)
-- [Diana Wang](https://hello-diana.github.io/)
-- [Yingting Gao](https://yingtinggao666.wixsite.com/design)
-- [Tejonidhi Deshpande](https://tejodeshpande.github.io/)
-- [Moeiini ‘Moi’ Reilly](https://moireilly.com/)
-- [Connor Pan](http://pancjp.com/)
-- [Rachel Baker-Ramos](https://www.rachelbakerdesigner.com/)
-- Haisley Kim
-- [Jacob Cook](https://www.linkedin.com/in/jacob-cook-22181a175/)
-- [Nikola Maruszewski](https://marusz.com/)
-- Xinye Wang
-- [Yibo Fu](https://yibo-fu.com)
-- [Summit Shrestha](https://sites.google.com/view/summitshrestha/)
-- [Tristan Daniel](https://tristan-daniel.netlify.app/)
-
+{{< roster "students" >}}
 
 ### Master Students
 
@@ -90,17 +73,8 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 ## Alumni
 
 ### PhD and Postdoctoral
-- Dr. Rawan Alharbi (Apple)
-- [Dr. Abu Bakar](https://www.linkedin.com/in/abu-bakar-764a4797/) (Qualcomm)
-- [Dr. Sougata Sen](https://www.bits-pilani.ac.in/goa/sougata-sen) (Assoc. Prof at BITS Pilani)
-- [Dr. Nivedita Arora](https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/arora-nivedita.html) (Asst. Prof at Northwestern)
-- [Dr. Tingyu Cheng](https://engineering.nd.edu/faculty/tingyu-cheng/) (Asst. Prof at Notre Dame)
-- [Dr. Stefany Cruz](https://www.stefanylcruz.com/) (Postdoc, University of Washington)
-- [Dr. Alex Cabral](https://a-cabral.github.io/) (Asst. Prof at MIT)
-- [Dr. Yaman Sangar](https://ee.calpoly.edu/faculty/ysangar) (Asst. Prof at Cal Poly)
-- [Dr. Blaine Rothrock](https://blainerothrock.com/) (Asst. Prof at Purdue)
-- [Dr. Christopher Kraemer](https://chrispkraemer.github.io/chrispkraemer/)
 
+{{< roster "alumni" >}}
 
 ### Masters
 - Manas Mhasakar (Meta)
@@ -131,3 +105,12 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - Chixiang Wang (PhD, Dartmouth)
 - Logan Danek (Burro)
 - Aaron-Patrick Empedrado (Hinge)
+
+<details class="text-sm">
+<summary>Photo credits</summary>
+
+Portraits come from members’ personal and university profiles, research groups and the [Ka Moamoa archive](https://users.eecs.northwestern.edu/~josiah/lab/team/).
+
+[Diana’s portrait](https://hello-diana.github.io/author/yiyang-diana-wang/avatar_hu_48ffe08eb0648232.jpg) © 2026 [Yiyang “Diana” Wang](https://hello-diana.github.io/) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+</details>

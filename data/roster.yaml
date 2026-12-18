@@ -1,0 +1,91 @@
+# Portraits are optional files in assets/team/. Omit photo to display initials.
+students:
+  - name: John Mamish
+    url: https://johnmamish.com/
+    photo: john-mamish.webp  # https://github.com/johnmamish
+  - name: Alex Curtiss
+    url: https://winnemaclabs.com/
+    photo: alex-curtiss.webp
+  - name: Rishabh Goel
+    url: https://www.rishgoel.com
+    photo: rishabh-goel.webp  # https://sites.google.com/view/uncommonsenselabs/people
+  - name: Eric Greenlee
+    url: https://ericgreenlee.github.io/
+    photo: eric-greenlee.webp
+  - name: Diana Wang
+    url: https://hello-diana.github.io/
+    photo: diana-wang.jpg
+  - name: Yingting Gao
+    url: https://yingtinggao666.wixsite.com/design
+    photo: yingting-gao.webp  # https://yingting-gao.com/home/
+  - name: Tejonidhi Deshpande
+    url: https://tejodeshpande.github.io/
+    photo: tejonidhi-deshpande.webp
+  - name: Moeiini ‘Moi’ Reilly
+    url: https://moireilly.com/
+    photo: moeiini-reilly.webp
+  - name: Connor Pan
+    url: http://pancjp.com/
+    photo: connor-pan.webp  # https://sites.gatech.edu/nsf-susmed/fellows/
+  - name: Rachel Baker-Ramos
+    url: https://www.rachelbakerdesigner.com/
+    photo: rachel-baker-ramos.webp  # https://rachelbakerramos.com/
+  - name: Haisley Kim
+    photo: haisley-kim.webp  # https://mshci.gatech.edu/people/student/haisley-kim
+  - name: Jacob Cook
+    url: https://www.linkedin.com/in/jacob-cook-22181a175/
+    photo: jacob-cook.webp  # https://irl.gatech.edu/people/
+  - name: Nikola Maruszewski
+    url: https://marusz.com/
+    photo: nikola-maruszewski.webp  # https://marusz.com/about/
+  - name: Xinye Wang
+    photo: xinye-wang.webp  # https://sites.google.com/view/uncommonsenselabs/people
+  - name: Yibo Fu
+    url: https://yibo-fu.com
+    photo: yibo-fu.webp  # https://sites.google.com/view/uncommonsenselabs/people
+  - name: Summit Shrestha
+    url: https://sites.google.com/view/summitshrestha/
+    photo: summit-shrestha.webp
+  - name: Tristan Daniel
+    url: https://tristan-daniel.netlify.app/
+    photo: tristan-daniel.webp
+
+alumni:
+  - name: Dr. Rawan Alharbi
+    photo: rawan-alharbi.webp  # https://www.rawanalharbi.com/
+    role: Apple
+  - name: Dr. Abu Bakar
+    url: https://www.linkedin.com/in/abu-bakar-764a4797/
+    photo: abu-bakar.webp  # https://users.eecs.northwestern.edu/~josiah/lab/team/
+    role: Qualcomm
+  - name: Dr. Sougata Sen
+    url: https://www.bits-pilani.ac.in/goa/sougata-sen
+    photo: sougata-sen.webp
+    role: Assoc. Prof at BITS Pilani
+  - name: Dr. Nivedita Arora
+    url: https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/arora-nivedita.html
+    photo: nivedita-arora.webp
+    role: Asst. Prof at Northwestern
+  - name: Dr. Tingyu Cheng
+    url: https://engineering.nd.edu/faculty/tingyu-cheng/
+    photo: tingyu-cheng.webp
+    role: Asst. Prof at Notre Dame
+  - name: Dr. Stefany Cruz
+    url: https://www.stefanylcruz.com/
+    photo: stefany-cruz.webp
+    role: Postdoc, University of Washington
+  - name: Dr. Alex Cabral
+    url: https://a-cabral.github.io/
+    photo: alex-cabral.webp
+    role: Asst. Prof at MIT
+  - name: Dr. Yaman Sangar
+    url: https://ee.calpoly.edu/faculty/ysangar
+    photo: yaman-sangar.webp
+    role: Asst. Prof at Cal Poly
+  - name: Dr. Blaine Rothrock
+    url: https://blainerothrock.com/
+    photo: blaine-rothrock.webp  # https://winnemaclabs.com/
+    role: Asst. Prof at Purdue
+  - name: Dr. Christopher Kraemer
+    url: https://chrispkraemer.github.io/chrispkraemer/
+    photo: christopher-kraemer.webp

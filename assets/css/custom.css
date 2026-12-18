@@ -27,3 +27,54 @@
 
 .awards-list { margin: 0; padding-left: 1.1rem; }
 .awards-list li { margin: 0.1rem 0; }
+
+/* Team page: let the available width beside the table of contents determine the columns. */
+.prose .team-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.5rem), 1fr));
+  gap: 1rem 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.team-roster > li {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.team-roster .team-avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0;
+  color: rgb(var(--color-primary-800));
+  background: rgb(var(--color-primary-100));
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.team-role {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: rgb(var(--color-neutral-600));
+}
+
+.dark .team-roster .team-avatar {
+  color: rgb(var(--color-primary-100));
+  background: rgb(var(--color-primary-900));
+}
+
+.dark .team-role {
+  color: rgb(var(--color-neutral-300));
+}
