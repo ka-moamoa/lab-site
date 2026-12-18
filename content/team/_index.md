@@ -69,6 +69,9 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - Diego Shipmon
 - Omer Inan
 - Pichaya "Palm" Limprayoon
+- Emmerson West
+- Wesley Hu
+- Ayden Lienau
 
 
 ## Alumni
