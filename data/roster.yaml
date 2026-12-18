@@ -15,8 +15,7 @@ postdocs:
     photo: eren-yildiz.png
   - name: Dr. Zeyu Yan
     url: https://zeyuyan.com/
-    photo: zeyu-yan.webp  # https://smartlab.cs.umd.edu/people
-    role: Incoming
+    photo: zeyu-yan-headshot.webp  # https://zeyuyan.com/assets/img/headshot.webp
 
 affiliates:
   - name: Dr. Nicole Kennard
