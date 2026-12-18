@@ -11,7 +11,11 @@ cascade:
   groupByYear: false
 ---
 
-The videos below describes some of group's research and vision as well as our projects on topics across health, sustainability, and interactive devices.
+## Who Owns the Wai (Water)? {#who-owns-the-wai}
+
+Who gets to decide how much water a data center can use? In this [*Communications of the ACM* interview](https://www.youtube.com/watch?v=D_6c8Oe5JaY), Josiah Hester discusses Hawaiʻi’s water law and what it can teach us about governing AI infrastructure. [Read his column on AI, power, and the public trust](https://cacm.acm.org/opinion/who-owns-the-wai-water-ai-power-and-the-public-trust/).
+
+{{< youtubeLite id="D_6c8Oe5JaY" label="Who Owns the Wai (Water)? AI, Power, and the Public Trust" >}}
 
 
 ## Research Vision
@@ -23,7 +27,7 @@ Below is a special seminar at Carnegie Mellon University covering the lab's rese
 
 ## Internet of Batteryless Things
 
-Additionally, a video feature from CACM on the Internet of Batteryless Things.
+*Communications of the ACM* explores how devices can run on energy harvested from their surroundings.
 
 {{< youtubeLite id="iFEkEtDXPLc" label="March 2024 CACM: The Internet of Batteryless Things " >}}
 
@@ -43,7 +47,7 @@ Additionally, a video feature from CACM on the Internet of Batteryless Things.
 Below is a recording of Prof. Hester's Keynote at Tapia, titled "A Batteryless Internet-of-Things: My Story of Handling Failure in Computing".
 
 <a href="https://vimeo.com/showcase/9871892/video/755799845" target="_blank">
-  <img width="7700px" src="../img/tapia.jpg" style="margin-top: 10px" />
+  <img width="700px" src="../img/tapia.jpg" style="margin-top: 10px" />
 </a>
 
 
@@ -55,7 +59,7 @@ Below are videos highlighting lab projects.
 
 
 
-{{< youtubeLite id="PDwaBupghuU" label=" 2204 Dirt Powered Fuel Cell That Runs Forever " >}}
+{{< youtubeLite id="PDwaBupghuU" label="Dirt Powered Fuel Cell That Runs Forever" >}}
 
 {{< youtubeLite id="2l2aSxeUPwQ" label="COVID-19 led to changing views on wearable tech, Northwestern study finds " >}}
 
@@ -72,7 +76,7 @@ Below are videos highlighting lab projects.
 
 ## Professor Hester Award Videos
 
-Below are videos highlighting Professor Hester and the labs work.
+Below are videos highlighting Professor Hester and the lab’s work.
 
 
 {{< youtubeLite id="XsXL81fZif0" label=" Dr. Josiah Hester | Outstanding Young Alumnus" >}}

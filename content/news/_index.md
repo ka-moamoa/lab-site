@@ -5,13 +5,11 @@ layout: "simple"
 
 {{< alert "lightbulb" >}}News and updates from the Ka Moamoa Lab, spanning research, publications, events, and community partnerships. {{< /alert >}}
 
-**(10/2026)** The [**Why is CHI in Hawaiʻi**](https://josiahhester.com/whychi/) site, Prof. Hester's 2023–24 appeal to the SIGCHI community following the Maui wildfires, is now permanently archived. Its FAQ, decision tree, demands, and resources are preserved unchanged.
+{{< lab-news >}}
 
-**(08/2026)** New **$1 million** NSF **CPS-CIR** award, [**Community-maintained Resilient AI Infrastructure for Local Food Security in Hawaii**](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2617465), collaborative with [**Purple Maiʻa Foundation**](https://purplemaia.org/) (PI Donavan Kealoha, co-PI Kelsey Amos). The project builds locally-grown, solar-powered AI compute clusters, assembled from low-cost and reused hardware, so farms across the Hawaiian Islands can get useful AI decision support even through power and connectivity disruptions.
+## Earlier news
 
-**(02/2026)** Huge batch of paper acceptances! Two papers on Indigeneity and HCI in [**ACM CHI**](https://chi2026.acm.org/), two papers around carbon-aware computing in [**ACM MobiSys**](https://www.sigmobile.org/mobisys/2026/), a paper on puncture recovery for soft-robots in [**ICRA**](https://2026.ieee-icra.org/), a paper on low power depth cameras in [**CVPR**](https://cvpr.thecvf.com/Conferences/2026), and finally a paper on soil powered computing at [**ACM SenSys**](https://sensys.acm.org/2026/index.html)! The most productive quarter in lab history!
-
-**(10/2025)** Our paper on **Conservation Technologies in Madagascar** wins a **Honorable Mention** at [CSCW!](https://programs.sigchi.org/cscw/2025/program/content/211104)
+**(10/2025)** Our paper on **Conservation Technologies in Madagascar** wins an **Honorable Mention** at [CSCW!](https://programs.sigchi.org/cscw/2025/program/content/211104)
 
 **(10/2025)** Another successful [**Summit on Responsible Computing, AI, and Society**](https://rcais.github.io/) in Atlanta!
 
@@ -31,7 +29,7 @@ layout: "simple"
 
 **(10/2024)** Leading the bioelectronics effort for a [**$35 million** ARPA-H effort **fighting diabetes.**](https://engineering.cmu.edu/news-events/news/2024/10/02-rogue.html)
 
-**(10/2024)** We presented **Kaona**, a Hawaiian Futurism tabletop RPG [game at CHI Play!](https://www.rachelbakerdesigner.com/blog/reflections-on-chi-play-2024)
+**(10/2024)** We presented **Kaona**, a Hawaiian Futurism tabletop RPG [game at CHI Play!](https://rachelbakerramos.com/work/kaona.html)
 
 **(07/2024)** A successful season complete of [**manoomin sensor**](https://manoom.in/) check-ins with Wisconsin tribes.
 
@@ -75,7 +73,7 @@ layout: "simple"
 
 **(11/2022)** We won the **Best Position Paper Award** at [ENSsys](https://www.enssys.org/2022/programme.php) for envisioning approaches to [circularity in computing!](https://dl.acm.org/doi/abs/10.1145/3560905.3568106)
 
-**(11/2022)** [**Protean**](https://protean.systems/) is presented at [ACM SenSys 2022](https://sensys.acm.org/2022/), the first major result from Prof. Hester's [**NSF CAREER**](https://kamoamoa.com/projects/intermittent-computing/) award!
+**(11/2022)** [**Protean**](https://protean.systems/) is presented at [ACM SenSys 2022](https://sensys.acm.org/2022/), the first major result from Prof. Hester's [**NSF CAREER**](/research/intermittent/) award!
 
 **(10/2022)** I was awarded a [**VMware Early Career Faculty Award**](https://www.vmware.com/company/research/faculty-programs.html#early)!
 

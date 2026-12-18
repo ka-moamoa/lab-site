@@ -48,13 +48,15 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 
 {{< roster "affiliates" >}}
 
-## PhD, Masters, Honors and Undergraduate Students
+<div id="phd-masters-honors-and-undergraduate-students"></div>
+
+## Students
 
 ### PhD Students
 
 {{< roster "students" >}}
 
-### Master Students
+### Master’s Students {#master-students}
 
 - Candace Boice
 
@@ -75,7 +77,8 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 
 {{< roster "alumni" >}}
 
-### Masters
+### Master’s {#masters}
+
 - Manas Mhasakar (Meta)
 - Amith Tallanki (Microsoft)
 - Michael Parkin (Lenovo)
@@ -91,7 +94,10 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - [Anil Kumar Soma](https://www.linkedin.com/in/soma1809/) (Qualcomm)
 - [Samuel Gussman](https://www.linkedin.com/in/samuel-gussman/)
 
-### Undergratuate
+<div id="undergratuate"></div>
+
+### Undergraduate
+
 - Bill Yen (PhD, Stanford)
 - Amy Guo (Amazon)
 - Alex Cindric (Rush Medical)

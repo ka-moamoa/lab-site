@@ -1,13 +1,13 @@
 ---
 title: "Sustainable Robotics"
-summary: "Reinventing robotic platforms,  with sustainable metrics in mind, reducing waste, energy, and increasing longevity. We reimagine full stack roboitics including materials, devices, propulsion, and controls across biohybrids and flying platforms."
+summary: "We design robots that use less energy, generate less waste and keep working after damage. Our projects range from battery-free aircraft to soft actuators that can recover from punctures."
 showHero: false
 layout: simple
 ---
 
 ![](img/FDR.png "Failure resilient robotic actuator platform.")
 
-Our work in sustainable robotics rethinks how robotic systems are designed, powered, deployed, and ultimately disposed of. As robotics increasingly moves into natural, human, and healthcare environments, we ask a fundamental question: \*what would it mean for robotic systems to be environmentally responsible, long-lived, and aligned with the ecologies and communities they operate within?\*
+Our work in sustainable robotics rethinks how robotic systems are designed, powered, deployed, and ultimately disposed of. As robotics increasingly moves into natural, human, and healthcare environments, we ask a fundamental question: *what would it mean for robotic systems to be environmentally responsible, long-lived, and aligned with the ecologies and communities they operate within?*
 
 Drawing from our broader research agenda in sustainable computing, we explore robotic platforms that minimize energy use, eliminate or reduce batteries, and leverage materials and behaviors inspired by living systems. Our goal is to create robotic systems that can operate for long periods of time with minimal maintenance, reduced ecological footprint, and new forms of interaction made possible by sustainability-first design.
 
@@ -42,6 +42,14 @@ This work connects material science, robotics, and sustainability, emphasizing l
 ---
 
 ## Publications
+
+**[Real-time Puncture Detection and Recovery for Pneumatic Soft Actuators](https://doi.org/10.1109/ICRA57385.2026.11696201)** · IEEE ICRA 2026
+
+A single motion sensor helps us detect punctures in a soft robot. By testing the actuator’s air chambers one at a time, we can locate the leak, estimate the damage and adjust inflation to maintain force. Read the [open manuscript](https://arxiv.org/abs/2609.08804) or explore our [puncture detection dataset](https://github.com/ka-moamoa/softbot-punctures).
+
+**[SpiderCam: Low-Power Snapshot Depth from Differential Defocus](https://nubivlab.github.io/SpiderCam/)** · **CVPR 2026 Highlight**
+
+Depth sensing can take up much of a small robot’s power budget. SpiderCam captures two views of the same scene at different focal settings and uses the difference in blur to estimate distance. The prototype produces 32.5 depth maps per second while drawing 624 milliwatts. [Read the paper](https://arxiv.org/abs/2603.17910).
 
 **[Battery-Free Flapping-Wing Aerial Robots](https://dl.acm.org/doi/full/10.1145/3746059.3747657)**  
 *Impact:* Demonstrates that aerial robotics can operate without batteries, enabling ultra-long-lived, low-maintenance platforms for sustainable sensing and monitoring.  

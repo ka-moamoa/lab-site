@@ -1,0 +1,16 @@
+{{ define "main" }}
+  {{/* The roster lives in the section content. Keep the theme's navigation without an article feed. */}}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+  <section class="mt-12 prose flex max-w-full flex-col dark:prose-invert lg:flex-row mb-10">
+    {{ if .Params.showTableOfContents }}
+      <div class="order-first lg:ms-auto px-0 lg:order-last lg:ps-8 lg:max-w-2xs">
+        <div class="toc ps-5 print:hidden lg:sticky lg:top-10">
+          {{ partial "toc.html" . }}
+        </div>
+      </div>
+    {{ end }}
+    <div class="min-w-0 min-h-0 max-w-prose w-full">{{ .Content }}</div>
+  </section>
+{{ end }}

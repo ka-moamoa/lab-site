@@ -78,3 +78,66 @@
 .dark .team-role {
   color: rgb(var(--color-neutral-300));
 }
+
+/* The main feed and the three homepage headlines share the same date column. */
+.lab-news article {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid rgb(var(--color-neutral-500), 0.25);
+  scroll-margin-top: 1.5rem;
+}
+
+.lab-news time {
+  color: rgb(var(--color-neutral-600));
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.65rem;
+}
+
+.dark .lab-news time {
+  color: rgb(var(--color-neutral-300));
+}
+
+.lab-news article h2 {
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.45;
+}
+
+.lab-news article p {
+  max-width: 74ch;
+  margin: 0.4rem 0 0;
+}
+
+.lab-news-brief article {
+  padding-block: 0.625rem;
+}
+
+.lab-news-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.lab-news-heading h2 {
+  margin: 0;
+}
+
+.lab-news-heading a {
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 36rem) {
+  .lab-news article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Fit long research titles on narrow phones. */
+#single_header h1 {
+  overflow-wrap: anywhere;
+}

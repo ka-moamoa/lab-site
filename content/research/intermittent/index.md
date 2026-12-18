@@ -98,11 +98,15 @@ Intermittent computing requires purpose-built hardware platforms because traditi
 </video>
 
 
+### BIONIC
+
+How can a battery-free sensor keep track of time while it has no power? [BIONIC](https://doi.org/10.1145/3745756.3809207) switches between two capacitors to estimate how quickly the device is harvesting energy. Its runtime uses that estimate to predict how long recharging will take and schedule tasks with deadlines. We presented this work at ACM MobiSys 2026.
+
 ### Federated Energy Storage
 Untethered sensing devices have, for decades, powered all system components (processors, sensors, actuators, etc) from a single shared energy store (battery or capacitor). When designing batteryless sensors that are powered by harvested energy, this traditional approach results in devices that charge slowly and that are more error prone, inflexible, and inefficient than they could be. Federated Energy partitions and prioritizes harvested energy automatically into multiple isolated smaller energy stores (capacitors), which simplifies task scheduling, enables efficient use of components with differing voltage requirements, and produces devices that charge more quickly under identical harvesting conditions than a traditional centralized approach.
 
 ### Flicker Prototyping Platform
-Flicker is a a platform for quickly prototyping batteryless embedded, energy harvesting sensors. Flicker is an extensible, modular, “plug and play” architecture that supports RFID, solar, and kinetic energy harvesting; passive and active wireless communication; and a wide range of sensors through common peripheral and harvester interconnects.
+Flicker is a platform for quickly prototyping batteryless embedded, energy harvesting sensors. Flicker is an extensible, modular, “plug and play” architecture that supports RFID, solar, and kinetic energy harvesting; passive and active wireless communication; and a wide range of sensors through common peripheral and harvester interconnects.
 
 ### Timekeeping Circuit and System [ACM ASPLOS 2020]
 We explored dynamic reconfiguration of remanence based timekeepers to facilitate more accurate timing of off periods. This system, BOTOKS, enables new applications like TDMA communication, from the enhanced timekeeping architecture and hardware platform. 

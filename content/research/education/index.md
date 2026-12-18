@@ -1,6 +1,6 @@
 ---
 title: "Education"
-summary: "We design place-based and culturally revitalizing educational experience and evaluate there effectiveness. We deploy novel educational infrastructure that embodies local values, and AI productivity tools for teachers. Our efforts prioritize Indigenous language support, community-based projects, and environmental stewardship."
+summary: "We work with teachers to design and evaluate place-based learning experiences and AI tools that reflect local values. Our efforts prioritize Indigenous language support, community-based projects, and environmental stewardship."
 cardView: false
 layout: "simple"
 
@@ -28,12 +28,14 @@ PLACES curricula are bilingual (ʻŌlelo Hawaiʻi and English) and are explicitl
 
 ![kumuconnect](img/KC_Hero.png "KumuConnect is an AI lesson planner assisting kumu (teachers) in Hawaii to build culturally relevant, place based curricula, worksheets, and lessons for classrooms.")
 
-These research insights have directly shaped how we build practical educational infrastructure, including [Kumu Connect, an AI lesson plan generator co-designed with Hawaiian immersion language teachers](http://kumuconnect.com). Kumu Connect is designed to generate standards-aligned, culturally relevant STEM lessons in both English and ʻŌlelo Hawaiʻi—explicitly responding to the reality that teacher shortages and limited resources disproportionately impact Indigenous and low-resource language settings, where educators are often forced to create materials from scratch while mainstream tools ignore cultural context. 
+These research insights have directly shaped how we build practical educational infrastructure, including [Kumu Connect, an AI lesson plan generator co-designed with Hawaiian immersion language teachers](https://kumuconnect.com/). Kumu Connect is designed to generate standards-aligned, culturally relevant STEM lessons in both English and ʻŌlelo Hawaiʻi—explicitly responding to the reality that teacher shortages and limited resources disproportionately impact Indigenous and low-resource language settings, where educators are often forced to create materials from scratch while mainstream tools ignore cultural context.
 
 In practice, Kumu Connect asks educators to define instructional context (e.g., grade band, CS standards, language), then supports culturally grounded planning by offering cultural references (moʻolelo, ʻōlelo noʻeau, and cultural practices) with explanations of how they connect to the targeted CS concept. Teachers can further specify delivery modes (such as outdoors or low-tech), generate a complete lesson plan (objectives, activities, prompts, assessments), and then refine/edit before saving or exporting.
 
 **Related Publications:**
 
+* [**Kumu Connect: Culturally-Authentic AI Tools to Enable Educator Agency and Data Sovereignty for Hawaiian K-12 CS Education**](https://doi.org/10.1145/3773077.3806104). ACM IDC (2026) · **Best Paper Honorable Mention**
+* [**Whose Knowledge Counts? Co-Designing Community-Centered AI Auditing Tools with Educators in Hawaiʻi**](https://doi.org/10.1145/3772318.3790958). ACM CHI (2026)
 * [**Kumu Connect: Design Thinking for Place-Based Generative Educational Technology in Hawaiian Immersion Schools**](https://doi.org/10.1145/3704637.3734781)  
 * [**"I Would Never Trust Anything Western": Kumu (Educator) Perspectives on Use of LLMs for Culturally Revitalizing CS Education in Hawaiian Schools**](https://doi.org/10.1145/3706599.3720282)  
 * [**"Those don't work for us": An Assets-Based Approach to Incorporating Emerging Technologies in Viable Hawaiian Teacher Support Tools for Culturally Relevant CS Education**](https://doi.org/10.1145/3653666.3656066)

@@ -1,0 +1,117 @@
+# Add each announcement once. Newer months come first, with file order breaking ties.
+# The homepage shows the first three titles. Keep published IDs stable for incoming links.
+- month: "2026-12"
+  id: kraemer-gussman
+  title: Congratulations to Dr. Christopher Kraemer and Samuel Gussman
+  body: >-
+    Chris earned his PhD and Sam completed his MS.
+    In his [November 11 defense](https://grad.gatech.edu/events/phd-defense-christopher-kraemer),
+    Chris showed how students and makers can program battery-free devices with tools they
+    already know, including MakeCode for micro:bit and Arduino. We’re proud to welcome
+    [both graduates to our alumni community](/team/#alumni).
+
+- month: "2026-12"
+  id: rcais-2026
+  title: Sasha Luccioni and Josiah Hester discuss AI on a finite planet
+  body: >-
+    At Georgia Tech’s [Summit on Responsible Computing, AI, and Society](https://rcais.computing.gatech.edu/agenda)
+    on December 7–8, Josiah Hester moderated a conversation with Sasha Luccioni about
+    the environmental costs of AI. He also joined Xiao Liu and Allen Hyde for a panel
+    on how to weigh those costs against the benefits of using AI for sustainability.
+
+- month: "2026-12"
+  id: welcome-zeyu-yan
+  title: Dr. Zeyu Yan joins Ka Moamoa as a postdoctoral fellow
+  body: >-
+    Welcome, [Zeyu](https://zeyuyan.com/)! He works with Josiah Hester and Omer Inan
+    across Georgia Tech’s Schools of Interactive Computing and Electrical and Computer Engineering.
+    His work on digital fabrication includes [DissolvPCB](/news/#dissolvpcb-design-award),
+    a circuit board that dissolves in water so its parts can be used again.
+
+- month: "2026-10"
+  id: why-chi-hawaii
+  title: “Why is CHI in Hawaiʻi” is now archived
+  body: >-
+    We’ve preserved [Prof. Hester’s 2023–24 appeal to the SIGCHI community](https://josiahhester.com/whychi/)
+    following the Maui wildfires. The original FAQ, decision tree, demands, and resources remain available.
+
+- month: "2026-09"
+  id: who-owns-the-wai
+  title: Who owns the water that powers AI?
+  body: >-
+    In [Who Owns the Wai (Water)?](https://cacm.acm.org/opinion/who-owns-the-wai-water-ai-power-and-the-public-trust/),
+    Josiah Hester draws on Hawaiʻi’s water law to ask who should decide where data centers
+    are built and how much water they use. [Watch the accompanying interview](/videos/#who-owns-the-wai)
+    for the October issue of *Communications of the ACM*.
+
+- month: "2026-09"
+  id: dissolvpcb-design-award
+  title: DissolvPCB earns a Fast Company design honorable mention
+  body: >-
+    *Fast Company* recognized [DissolvPCB](https://www.cs.umd.edu/article/2026/09/dissolvable-circuit-board-designed-reuse-earns-design-recognition)
+    in the student category of its 2026 Innovation by Design Awards. Working with colleagues
+    at the University of Maryland and Notre Dame, we recovered more than 98% of the materials
+    from our prototype boards for reuse.
+
+- month: "2026-09"
+  id: rachel-baker-ramos-stamps
+  title: Rachel Baker-Ramos begins her PhD as a Stamps Fellow
+  body: >-
+    Congratulations to [Rachel Baker-Ramos](https://rachelbakerramos.com/) on receiving
+    [Georgia Tech’s Stamps Fellowship](https://www.gatech.edu/news/2026/09/03/isbell-stamps-fellowships-advance-minority-led-research-school-ic)!
+    Rachel will continue working with Hawaiian educators on how teachers can shape the AI
+    tools they use in their classrooms.
+
+- month: "2026-08"
+  id: hawaii-food-security
+  title: NSF awards $1 million for community-run AI infrastructure in Hawaiʻi
+  body: >-
+    We’re partnering with [Purple Maiʻa Foundation](https://purplemaia.org/) on a
+    [$1 million NSF CPS-CIR project for local food security](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2617465)
+    with PI Donavan Kealoha and co-PI Kelsey Amos. We’ll build solar-powered computing clusters
+    from low-cost and reused hardware so farms can keep using local AI tools when power or
+    internet service fails.
+
+- month: "2026-06"
+  id: spidercam-cvpr
+  title: SpiderCam earns a CVPR Highlight
+  body: >-
+    [SpiderCam](https://nubivlab.github.io/SpiderCam/) uses two sensors focused at different
+    distances to measure depth in real time while drawing less than a watt. Congratulations to
+    John Mamish, Yaman Sangar and our collaborators at Northwestern and Purdue!
+
+- month: "2026-06"
+  id: kumu-connect-idc
+  title: Kumu Connect earns a Best Paper Honorable Mention at IDC
+  body: >-
+    [Rachel Baker-Ramos and coauthors](https://doi.org/10.1145/3773077.3806104) received the
+    award at ACM Interaction Design and Children. Hawaiian immersion teachers helped design
+    [Kumu Connect](/research/education/) so educators can guide how AI uses local knowledge
+    when planning computer science lessons.
+
+- month: "2026-05"
+  id: soil-batteries-enssys
+  title: Soil-powered computing wins Best Paper at ENSsys
+  body: >-
+    Undergraduates Simon Guterman, Pichaya Limprayoon and Diego Shipmon teamed up with
+    John Mamish, Josiah Hester and Yaman Sangar to study how [microbial fuel cells in soil](https://doi.org/10.1109/ENSSYS71150.2026.00009)
+    can reliably power sensors. Their paper won the [Best Paper Award at ENSsys](https://www.enssys.org/2026/programme.php).
+
+- month: "2026-04"
+  id: noondawind-chi
+  title: Noondawind earns a Best Paper Honorable Mention at CHI
+  body: >-
+    We co-designed [Noondawind](/research/cyber-infrastructure/) with Ojibwe partners to
+    bring together water quality measurements, community knowledge and policy information
+    for the stewardship of manoomin (wild rice). [Our paper](https://doi.org/10.1145/3772318.3791870)
+    describes how Tribal priorities shaped the dashboard and who can access its data.
+
+- month: "2026-02"
+  id: research-papers-2026
+  title: Seven papers accepted across five conferences
+  body: >-
+    Our most productive quarter yet! Two papers at [CHI](https://chi2026.acm.org/) explore Indigenous perspectives
+    in computing. Our two [MobiSys papers](https://www.sigmobile.org/mobisys/2026/accepted_papers/) cover carbon-aware
+    machine learning and battery-free devices. The other papers cover puncture recovery in soft robots
+    at [ICRA](https://2026.ieee-icra.org/), low-power depth cameras at [CVPR](https://cvpr.thecvf.com/Conferences/2026)
+    and environmental sensing at [SenSys](https://sensys.acm.org/2026/index.html).

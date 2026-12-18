@@ -4,7 +4,8 @@ staff:
     url: https://www.saadahmedch.com/
     photo: saad-ahmed.webp  # https://users.eecs.northwestern.edu/~josiah/lab/team/
   - name: Gabriela Buraglia
-    photo: gabriela-buraglia.webp  # https://www.gabiburaglia.com/
+    url: https://www.gabiburaglia.com/
+    photo: gabriela-buraglia.webp
 
 postdocs:
   - name: Dr. Sylvia H. Janicki
@@ -31,7 +32,7 @@ students:
     url: https://winnemaclabs.com/
     photo: alex-curtiss.webp
   - name: Rishabh Goel
-    url: https://www.rishgoel.com
+    url: https://www.linkedin.com/in/rishgoel98/
     photo: rishabh-goel.webp  # https://sites.google.com/view/uncommonsenselabs/people
   - name: Eric Greenlee
     url: https://ericgreenlee.github.io/
@@ -40,8 +41,8 @@ students:
     url: https://hello-diana.github.io/
     photo: diana-wang.jpg
   - name: Yingting Gao
-    url: https://yingtinggao666.wixsite.com/design
-    photo: yingting-gao.webp  # https://yingting-gao.com/home/
+    url: https://yingting-gao.com/home/
+    photo: yingting-gao.webp
   - name: Tejonidhi Deshpande
     url: https://tejodeshpande.github.io/
     photo: tejonidhi-deshpande.webp
@@ -52,8 +53,8 @@ students:
     url: http://pancjp.com/
     photo: connor-pan.webp  # https://sites.gatech.edu/nsf-susmed/fellows/
   - name: Rachel Baker-Ramos
-    url: https://www.rachelbakerdesigner.com/
-    photo: rachel-baker-ramos.webp  # https://rachelbakerramos.com/
+    url: https://rachelbakerramos.com/
+    photo: rachel-baker-ramos.webp
   - name: Haisley Kim
     photo: haisley-kim.webp  # https://mshci.gatech.edu/people/student/haisley-kim
   - name: Jacob Cook
@@ -76,7 +77,8 @@ students:
 
 alumni:
   - name: Dr. Rawan Alharbi
-    photo: rawan-alharbi.webp  # https://www.rawanalharbi.com/
+    url: https://www.rawanalharbi.com/
+    photo: rawan-alharbi.webp
     role: Apple
   - name: Dr. Abu Bakar
     url: https://www.linkedin.com/in/abu-bakar-764a4797/
@@ -107,9 +109,9 @@ alumni:
     photo: yaman-sangar.webp
     role: Asst. Prof at Cal Poly
   - name: Dr. Blaine Rothrock
-    url: https://blainerothrock.com/
+    url: https://www.cs.purdue.edu/people/faculty/rothrocb.html
     photo: blaine-rothrock.webp  # https://winnemaclabs.com/
-    role: Asst. Prof at Purdue
+    role: Assistant Teaching Professor at Purdue University in Indianapolis
   - name: Dr. Christopher Kraemer
     url: https://chrispkraemer.github.io/chrispkraemer/
     photo: christopher-kraemer.webp

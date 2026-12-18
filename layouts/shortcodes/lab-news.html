@@ -1,0 +1,18 @@
+{{- $items := sort hugo.Data.news "month" "desc" -}}
+{{- $limit := .Get "limit" -}}
+{{- if $limit }}{{ $items = first (int $limit) $items }}{{ end -}}
+<div class="lab-news{{ if $limit }} lab-news-brief{{ end }}">
+  {{ range $items }}
+    <article{{ if not $limit }} id="{{ .id }}"{{ end }}>
+      <time datetime="{{ .month }}">{{ time.Format "Jan 2006" (printf "%s-01" .month) }}</time>
+      <div>
+        {{ if $limit }}
+          <a href="{{ relref $.Page "/news" }}#{{ .id }}">{{ .title }}</a>
+        {{ else }}
+          <h2>{{ .title }}</h2>
+          <p>{{ $.Page.RenderString .body }}</p>
+        {{ end }}
+      </div>
+    </article>
+  {{ end }}
+</div>

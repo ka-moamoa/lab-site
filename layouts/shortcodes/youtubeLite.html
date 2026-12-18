@@ -1,0 +1,2 @@
+{{/* Blowfish's bundled shortcode uses the video ID in place of the accessible label. */}}
+<lite-youtube videoid="{{ .Get "id" }}" playlabel="Play {{ .Get "label" | default "video" }}" params="{{ .Get "params" }}"></lite-youtube>
