@@ -98,7 +98,7 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 - [Dr. Stefany Cruz](https://www.stefanylcruz.com/) (Postdoc, University of Washington)
 - [Dr. Alex Cabral](https://a-cabral.github.io/) (Asst. Prof at MIT)
 - [Dr. Yaman Sangar](https://ee.calpoly.edu/faculty/ysangar) (Asst. Prof at Cal Poly)
-- [Blaine Rothrock](https://blainerothrock.com/) (Asst. Prof at Purdue)
+- [Dr. Blaine Rothrock](https://blainerothrock.com/) (Asst. Prof at Purdue)
 - [Dr. Christopher Kraemer](https://chrispkraemer.github.io/chrispkraemer/)
 
 
