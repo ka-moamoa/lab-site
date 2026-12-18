@@ -15,7 +15,7 @@
         {{ else }}
           {{ .name }}
         {{ end }}
-        {{ with .role }}<span class="team-role">{{ . }}</span>{{ end }}
+        {{ with .role }}<span class="team-role">{{ . | markdownify }}</span>{{ end }}
       </div>
     </li>
   {{ end }}

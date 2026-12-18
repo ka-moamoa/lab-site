@@ -1,4 +1,29 @@
 # Portraits are optional files in assets/team/. Omit photo to display initials.
+staff:
+  - name: Dr. Saad Ahmed
+    url: https://www.saadahmedch.com/
+    photo: saad-ahmed.webp  # https://users.eecs.northwestern.edu/~josiah/lab/team/
+  - name: Gabriela Buraglia
+    photo: gabriela-buraglia.webp  # https://www.gabiburaglia.com/
+
+postdocs:
+  - name: Dr. Sylvia H. Janicki
+    url: https://sylviahjanicki.com/
+    photo: sylvia-janicki.webp  # https://sites.google.com/view/escapelab/People
+  - name: Dr. Eren Yildiz
+    url: https://erenyildiz33.github.io/
+    photo: eren-yildiz.png
+  - name: Dr. Zeyu Yan
+    url: https://zeyuyan.com/
+    photo: zeyu-yan.webp  # https://smartlab.cs.umd.edu/people
+    role: Incoming
+
+affiliates:
+  - name: Dr. Nicole Kennard
+    url: https://research.gatech.edu/people/nicole-kennard
+    photo: nicole-kennard.webp
+    role: Assistant Director for Community-Engaged Research at [BBISS](https://sustainablesystems.gatech.edu/)
+
 students:
   - name: John Mamish
     url: https://johnmamish.com/

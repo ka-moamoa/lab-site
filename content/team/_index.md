@@ -37,17 +37,16 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 ## Researchers
 
 ### Research Staff
-- [Dr. Saad Ahmed](https://www.saadahmedch.com/)
-- Gabriela Buraglia
+
+{{< roster "staff" >}}
 
 ### Postdoctoral Fellows
 
-- [Dr. Sylvia H. Janicki](https://sylviahjanicki.com/)
-- [Dr. Eren Yildiz](https://erenyildiz33.github.io/)
-- [Dr. Zeyu Yan](https://zeyuyan.com/) (Incoming)
+{{< roster "postdocs" >}}
 
 ### Affiliated Researchers
-- [Dr. Nicole Kennard](https://research.gatech.edu/people/nicole-kennard), Assistant Director for Community-Engaged Research at [BBISS](https://sustainablesystems.gatech.edu/)
+
+{{< roster "affiliates" >}}
 
 ## PhD, Masters, Honors and Undergraduate Students
 
@@ -110,6 +109,8 @@ sharingLinks: [ "linkedin", "twitter", "email"]
 <summary>Photo credits</summary>
 
 Portraits come from members’ personal and university profiles, research groups and the [Ka Moamoa archive](https://users.eecs.northwestern.edu/~josiah/lab/team/).
+
+[Eren’s portrait](https://erenyildiz33.github.io/authors/admin/avatar_hu_865e8a03d3ad6b4a.png) © 2026 [Eren Yildiz](https://erenyildiz33.github.io/) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 [Diana’s portrait](https://hello-diana.github.io/author/yiyang-diana-wang/avatar_hu_48ffe08eb0648232.jpg) © 2026 [Yiyang “Diana” Wang](https://hello-diana.github.io/) · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
